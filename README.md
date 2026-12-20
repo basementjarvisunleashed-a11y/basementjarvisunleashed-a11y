@@ -1,20 +1,30 @@
-# ⚙️ HGX Engineering
+# 🔵 J.A.R.V.I.S.
 
-> **Basement Jarvis Unleashed** — building sovereign, open-source systems: Bitcoin games, a personal AI estate, and the academy/research around them. Separate projects, one engineering house.
+## Joint-Ambient-Ready-Variance-Intelligence-System
 
-[![21 Sats v19](https://img.shields.io/badge/21_SATS-v19_spectator_rail-8b5cf6?style=for-the-badge)](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack) [![Play](https://img.shields.io/badge/PLAY-GitHub_Pages-f7931a?style=for-the-badge&logo=github&logoColor=white)](https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/) [![Jarvis Estate](https://img.shields.io/badge/JARVIS_ESTATE-separate_project-1f6feb?style=for-the-badge)](https://github.com/basementjarvisunleashed-a11y/jarvis-estate) [![Board](https://img.shields.io/badge/ROADMAP-board-2ea043?style=for-the-badge&logo=github&logoColor=white)](https://github.com/users/basementjarvisunleashed-a11y/projects/2)
+> **HGX Engineering** — sovereign, open-source systems built in the open: Bitcoin games you run on your own node, a separate doctoral personal-AI estate, and the academy and research around them. Separate projects, one engineering house, honest gates on every claim.
+
+[![21 Sats v19.0.0-beta](https://img.shields.io/badge/21_SATS-v19.0.0--beta_Spectator_Rail-8b5cf6?style=for-the-badge)](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack)
+[![Play on GitHub Pages](https://img.shields.io/badge/PLAY-GitHub_Pages-f7931a?style=for-the-badge&logo=github&logoColor=white)](https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/)
+[![Jarvis Estate](https://img.shields.io/badge/JARVIS_ESTATE-separate_doctoral_project-1f6feb?style=for-the-badge)](https://github.com/basementjarvisunleashed-a11y/jarvis-estate)
+[![Real sats locked](https://img.shields.io/badge/REAL_SATS-LOCKED_node_%2B_LND_only-b91c1c?style=for-the-badge)](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14)
+[![Roadmap board](https://img.shields.io/badge/ROADMAP-board-2ea043?style=for-the-badge&logo=github&logoColor=white)](https://github.com/users/basementjarvisunleashed-a11y/projects/2)
 
 ![HGX Arcade banner](https://raw.githubusercontent.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/main/assets/banner.svg)
 
-## 🏛 Divisions structure
+**Start here, in order:** 🃏 [21 Sats Lightning Blackjack](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack) first · 🤖 [Jarvis Estate](https://github.com/basementjarvisunleashed-a11y/jarvis-estate) second · 🎓 HGX Academy · 🔬 Research / Watchtower
+
+---
+
+## 🏛 The house: HGX Engineering
 
 ```mermaid
 flowchart TD
-  HGX[HGX Engineering] --> ARCADE[HGX Arcade - games]
-  HGX --> ESTATE[Jarvis Estate - separate project]
-  HGX --> ACADEMY[HGX Academy - OPERATOR PRIME]
-  HGX --> RESEARCH[Research / Watchtower / audits]
-  ARCADE --> SATS[21 Sats Lightning Blackjack v19]
+  HGX[HGX Engineering - parent] --> ARCADE[HGX Arcade - Bitcoin games]
+  HGX --> ESTATE[Jarvis Estate - separate doctoral project]
+  HGX --> ACADEMY[HGX Academy - operator training]
+  HGX --> RESEARCH[Research / Watchtower - audits and proof]
+  ARCADE --> SATS[21 Sats Lightning Blackjack]
   ARCADE --> FUTURE[Future games: Poker - Roulette - Dice]
   ESTATE --> BRAIN[Local Jarvis dual brain]
   ESTATE --> REA[REA reverse engineering]
@@ -22,33 +32,77 @@ flowchart TD
 
 | Division | What it is | Flagship / status | Start here |
 |---|---|---|---|
-| 🃏 **HGX Arcade** | Bitcoin games division. Your keys, your node, provably fair, play sats first. | **21 Sats v19 spectator rail** shipped 2026-12-18; Poker/Roulette/Dice coming-soon | [Play](https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/) · [Repo](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack) · [Wiki](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/wiki/Spectator-Rail) · [Discussions](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/39) · [Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) |
-| 🤖 **Jarvis Estate** | **Separate project:** open-source personal AI on Kali Linux (J.A.R.V.I.S. — Joint Ambient Ready Variance Intelligence System). | REA reverse engineering, dual local brain | [Repo](https://github.com/basementjarvisunleashed-a11y/jarvis-estate) · [Site](https://basementjarvisunleashed-a11y.github.io/jarvis-estate/) |
-| 🎓 **HGX Academy** | Operator training division. | OPERATOR PRIME course (in Jarvis Estate) | [Jarvis Estate](https://github.com/basementjarvisunleashed-a11y/jarvis-estate) |
-| 🔬 **Research / Watchtower** | Audits, proof, backtesting, honest gaps. | v19 proof audit; bulletproof-or-honest-gap rule | [V19 audit](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/docs/V19-PROOF-AUDIT.md) |
-| ⚙️ **HGX Engineering** | Parent engineering: CI, security, presentation, release discipline across divisions. | Every menu accounted, every claim tested or labelled roadmap | [Actions](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/actions) |
+| 🃏 **HGX Arcade** | Bitcoin games division of HGX Engineering. Your keys, your node, provably fair, play sats first. | **21 Sats v19.0.0-beta Spectator Rail** current; **v18.0.0** latest final; Poker / Roulette / Dice coming | [Play](https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/) · [Repo](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack) · [Wiki](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/wiki) · [Discussions](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions) · [Board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) |
+| 🤖 **Jarvis Estate** | **Separate doctoral project:** open-source personal AI — J.A.R.V.I.S., Joint Ambient Ready Variance Intelligence System. Not part of the arcade; the arcade is not part of it. | REA reverse engineering, dual local brain, formalisms programme | [Repo](https://github.com/basementjarvisunleashed-a11y/jarvis-estate) · [Site](https://basementjarvisunleashed-a11y.github.io/jarvis-estate/) |
+| 🎓 **HGX Academy** | Operator training division. | OPERATOR PRIME course, inside Jarvis Estate | [Jarvis Estate](https://github.com/basementjarvisunleashed-a11y/jarvis-estate) |
+| 🔬 **Research / Watchtower** | Audits, backtesting, proof, and honest gaps — labelled, never buried. | Bulletproof-or-honest-gap rule across every flagship | [21 Sats audits](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/tree/main/docs) |
+| ⚙️ **HGX Engineering** | Parent engineering: CI, security, presentation, release discipline across divisions. | Branch + PR + checks only; no direct pushes to main | [Actions](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/actions) |
 
-## 🃏 HGX Arcade — now + future games
+---
 
-| Game | Status | Notes |
-|---|---|---|
-| **21 Sats Lightning Blackjack** | ✅ **v19 live** | Spectator rail (30s delay, anti-collusion, replay), counting + prediction heatmap, 340 registry, health 19, NIP-07, your node + LND + Nostr, MIT. Real sats gated. |
-| Poker | 🔜 Coming-soon | Catalogued in the lobby; slots into HGX Arcade structure. |
-| Roulette | 🔜 Coming-soon | Catalogued in the lobby. |
-| Dice | 🔜 Coming-soon | Catalogued in the lobby. |
-| Future projects/games | 🧭 Roadmap | New titles get: repo or lobby module, Wiki, Discussions, board, Pages, CI — every menu accounted from day one. |
+## 🃏 HGX Arcade — 21 Sats Lightning Blackjack
+
+**HGX Arcade · HGX Engineering · Jarvis.** Bitcoin-only, sats-only, open source (MIT), GitHub-first. The thesis: incentivize everyone to run a Bitcoin node + LND + Nostr — self-sovereign play, no custodian, no exceptions.
+
+| Proof point | State (2026-12-20) |
+|---|---|
+| Current build | **v19.0.0-beta Spectator Rail** — delayed anti-collusion spectator view, hand replay |
+| Latest final | **v18.0.0** — counting + prediction engine: live heat map, real-time % chance on everything |
+| Feature registry | **350** entries, honestly split live vs roadmap in-repo |
+| Main head | [`1f93c63`](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/commit/1f93c6389b554f69c3080632e1171eab935bc9a3) — merge of [PR #65](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/65) (signet runbook, PR #63/#65) |
+| Tests | **219/219** at PR #62 |
+| Security | CodeQL **0 open / 16 closed** |
+| Surfaces | [Discussion #66](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/66) · Wiki 17 revisions · board Done 26 · GitHub Pages live |
+| Sole open issue | [#14](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14) — v20 sovereign operator rehearsal; **live signet drill not run yet** |
+
+### 🔒 Real sats are LOCKED — the only-way rule
+
+> **The entire and only way to play 21 Sats with real sats is to run a Bitcoin node + LND Lightning. Absolutely no exceptions.**
+
+Real-sats play requires the dealer's own **Bitcoin Core node (RPC verified) + LND (direct REST verified), locally**. No tip source, no hosted cashier, no mock, no config flag substitutes. **Exits are never gated.** Deposits stay locked until LND is funded and a 2,100-sat proof cycle passes. Fake sats are playable now; the gate lifts only on proof, never on a promise.
+
+### 🎲 Future games
+
+| Game | Status |
+|---|---|
+| **21 Sats Lightning Blackjack** | ✅ v19.0.0-beta current · v18.0.0 latest final |
+| Poker | 🔜 Coming — catalogued in the lobby, slots into HGX Arcade |
+| Roulette | 🔜 Coming — catalogued in the lobby |
+| Dice | 🔜 Coming — catalogued in the lobby |
+| Future titles | 🧭 Roadmap — each gets repo/lobby module, Wiki, Discussions, board, Pages, CI from day one |
+
+---
+
+## 🧠 Built with a local LLM — the Unsloth handshake
+
+The 21 Sats GUI/frontend is made by a **local model running 24/7**: **Qwen4-35B-A3B-GGUF** in **Unsloth Studio** (project: "21 Sats (frontend)"). No cloud frontend factory — the operator's own machine does the work.
+
+The handshake, every time:
+
+1. **Local Qwen builds** the GUI/frontend in its Unsloth sandbox and reports state in `STATUS.json` (`working` / `ready_for_handover` / `blocked` / `idle`) — the sandbox file is canonical, the repo file is its mirror.
+2. **Jarvis fetches read-only** and verifies against `main` — a copy that is not newer is never merged.
+3. **Jarvis fixes/integrates, tests, opens a PR**, and merges only after checks pass.
+4. **Publish everywhere:** website/GitHub, Discussions, Wiki, board — then deploy and report proof plus gaps.
+
+No status file means watch, never sync. Automation never merges unattended. Branch + PR + checks only — no direct pushes, ever.
+
+---
 
 ## 🤖 Jarvis Estate — separate, on purpose
 
-Jarvis Estate is **not** part of 21 Sats and 21 Sats is not part of Jarvis Estate. They share HGX Engineering standards (tests, audits, honest gaps, graphical presentation) and nothing else by default: separate repos, boards, releases, and roadmaps.
+Jarvis Estate is a **separate doctoral project**: an open-source personal AI estate (REA reverse engineering, a dual local brain, the OPERATOR PRIME course under HGX Academy). It shares HGX Engineering standards — tests, audits, honest gaps, graphical presentation — and nothing else by default: separate repos, boards, releases, and roadmaps. 21 Sats first, Jarvis second, never conflated.
 
 ## 🧭 Every menu, accounted
 
-For each flagship: **Code/README · Issues · Pull requests · Agents · Discussions · Actions · Projects board · Wiki · Security and quality · Insights · Settings/Pages** — checked at ship time, with stale counts fixed or labelled historical.
+For each flagship: **Code/README · Issues · Pull requests · Discussions · Actions · Projects board · Wiki · Security and quality · Insights · Pages** — checked at ship time, stale counts fixed or labelled historical. Roadmap is not live. Promotion requires code + tests + docs together. No secrets, ever.
 
 ## 📬 Contact
 
 - X: [@BasementJarvisU](https://x.com/BasementJarvisU) · [@hgxengineering](https://x.com/hgxengineering)
 - Markham, Ontario, Canada 🇨🇦
 
-> Roadmap is not live. Promotion requires code + tests + docs together. No secrets, ever.
+---
+
+**HGX Engineering · HGX Academy · Jarvis** — games: **HGX Arcade · HGX Engineering · Jarvis**
+
+@basementjarvisu · basementjarvisunleashed@gmail.com

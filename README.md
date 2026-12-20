@@ -49,10 +49,10 @@ flowchart TD
 | Current build | **v19.0.0-beta Spectator Rail** — delayed anti-collusion spectator view, hand replay |
 | Latest final | **v18.0.0** — counting + prediction engine: live heat map, real-time % chance on everything |
 | Feature registry | **350** entries, honestly split live vs roadmap in-repo |
-| Main head | [`1f93c63`](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/commit/1f93c6389b554f69c3080632e1171eab935bc9a3) — merge of [PR #65](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/65) (signet runbook, PR #63/#65) |
+| Main head | [`1599398`](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/67) — merge of [PR #67](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/67) — epic Dec 20 local Qwen/Unsloth update (announced in [Discussion #68](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/68); signet runbook was PR #63/#65, Discussion #66) |
 | Tests | **219/219** at PR #62 |
 | Security | CodeQL **0 open / 16 closed** |
-| Surfaces | [Discussion #66](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/66) · Wiki 17 revisions · board Done 26 · GitHub Pages live |
+| Surfaces | [Discussion #68](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/68) · Wiki 18 revisions · board Done 27 · GitHub Pages live |
 | Sole open issue | [#14](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14) — v20 sovereign operator rehearsal; **live signet drill not run yet** |
 
 ### 🔒 Real sats are LOCKED — the only-way rule
@@ -106,3 +106,14 @@ For each flagship: **Code/README · Issues · Pull requests · Discussions · Ac
 **HGX Engineering · HGX Academy · Jarvis** — games: **HGX Arcade · HGX Engineering · Jarvis**
 
 @basementjarvisu · basementjarvisunleashed@gmail.com
+
+
+---
+
+## ⚡ Epic Dec 20 — published everywhere (2026-12-20)
+
+[PR #67](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/pull/67) (`1599398`) is the epic Dec 20 update: **local Qwen4-35B-A3B-GGUF serving + Unsloth QLoRA fine-tune, current truth everywhere** — v19.0.0-beta, registry **350**, health/schema v19.
+
+Published across every surface: this profile (pins: **21 Sats first, Jarvis Estate second**), repo About (350-feature registry — *Local Qwen builds it*), [Discussion #68](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/discussions/68) (pinned announcement), [Wiki Home](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/wiki) epic section (18 revisions), [roadmap board](https://github.com/users/basementjarvisunleashed-a11y/projects/2) (PR #67 in Done: 27), and [GitHub Pages](https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/) epic section — verified live 2026-12-20.
+
+🔒 Real sats stay **locked** — signet drill not run yet (#14 open). **Play sats now; real sats gated.** Your keys, your node, your arcade.

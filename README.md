@@ -16,6 +16,14 @@
 
 ---
 
+## ⭐ SPOTLIGHT — Halo Jarvis (favourite project)
+
+**[Halo Jarvis](https://github.com/basementjarvisunleashed-a11y/halo_jarvis)** — J.A.R.V.I.S. on Brilliant Labs Halo glasses. **Speed is the law:** smallest fast vision model entirely on GPU, iPhone/iPad/Watch bridge over Tailscale to a local Unsloth model, streaming answers, sentence-early speech, instant HUD, REA mode. Day-one kit for anyone who buys the glasses: [site](https://basementjarvisunleashed-a11y.github.io/halo_jarvis/) · [quickstart](https://github.com/basementjarvisunleashed-a11y/halo_jarvis/blob/main/docs/quickstart-15-minutes.md)
+
+21 Sats is now the public's: [Version 21 — fork it and make it yours](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/VERSION-21-FORK-IT.md).
+
+---
+
 ## 🏛 The house: HGX Engineering
 
 ```mermaid

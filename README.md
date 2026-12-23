@@ -2,25 +2,23 @@
 
 ## Joint-Ambient-Ready-Variance-Intelligence-System
 
-> **HGX Engineering** — sovereign, open-source systems built in the open: Bitcoin games you run on your own node, a separate doctoral personal-AI estate, and the academy and research around them. Separate projects, one engineering house, honest gates on every claim.
+> **HGX Engineering** — sovereign, open-source systems built in the open.
+> Right now, one project matters above all: **Halo Jarvis**.
 
-[![21 Sats v19.0.0-beta](https://img.shields.io/badge/21_SATS-v19.0.0--beta_Spectator_Rail-8b5cf6?style=for-the-badge)](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack)
-[![Play on GitHub Pages](https://img.shields.io/badge/PLAY-GitHub_Pages-f7931a?style=for-the-badge&logo=github&logoColor=white)](https://basementjarvisunleashed-a11y.github.io/21-sats-lightning-blackjack/)
-[![Jarvis Estate](https://img.shields.io/badge/JARVIS_ESTATE-separate_doctoral_project-1f6feb?style=for-the-badge)](https://github.com/basementjarvisunleashed-a11y/jarvis-estate)
-[![Real sats locked](https://img.shields.io/badge/REAL_SATS-LOCKED_node_%2B_LND_only-b91c1c?style=for-the-badge)](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/14)
-[![Roadmap board](https://img.shields.io/badge/ROADMAP-board-2ea043?style=for-the-badge&logo=github&logoColor=white)](https://github.com/users/basementjarvisunleashed-a11y/projects/2)
+[![Halo Jarvis](https://img.shields.io/badge/HALO_JARVIS-favourite_project-0ea5e9?style=for-the-badge)](https://github.com/basementjarvisunleashed-a11y/halo_jarvis)
+[![Epic speed](https://img.shields.io/badge/EPIC_SPEED-TTFT_74ms-22c55e?style=for-the-badge)](https://github.com/basementjarvisunleashed-a11y/halo_jarvis/blob/main/docs/BENCHMARKS.md)
+[![Vision gate](https://img.shields.io/badge/VISION-OCR_5%2F5-8b5cf6?style=for-the-badge)](https://github.com/basementjarvisunleashed-a11y/halo_jarvis/blob/main/docs/BENCHMARKS.md)
+[![Tailnet only](https://img.shields.io/badge/TAILNET_ONLY-never_Funnel-b91c1c?style=for-the-badge)](https://github.com/basementjarvisunleashed-a11y/halo_jarvis/blob/main/docs/threat-model.md)
+[![Discussions](https://img.shields.io/badge/DISCUSSIONS-open-f7931a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/basementjarvisunleashed-a11y/halo_jarvis/discussions)
 
-![HGX Arcade banner](https://raw.githubusercontent.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/main/assets/banner.svg)
+## ⭐ Halo Jarvis — the favourite, the focus
 
-**Start here, in order:** 🃏 [21 Sats Lightning Blackjack](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack) first · 🤖 [Jarvis Estate](https://github.com/basementjarvisunleashed-a11y/jarvis-estate) second · 🎓 HGX Academy · 🔬 Research / Watchtower
+**[Halo Jarvis](https://github.com/basementjarvisunleashed-a11y/halo_jarvis)** — J.A.R.V.I.S. on Brilliant Labs Halo glasses, talking to your own local model. No cloud brain, no subscription gatekeeper, no data leaving your tailnet.
 
----
+**Speed is the law**, proven on real Acer hardware (2026-12-23): TTFT ~74 ms, decode ~130 tok/s, gateway ask 375 ms, vision OCR 5/5 — smallest fast vision model entirely on GPU, iPhone/iPad/Watch bridge over Tailscale Serve to a local Unsloth model, streaming answers, sentence-early speech, instant HUD, REA mode.
 
-## ⭐ SPOTLIGHT — Halo Jarvis (favourite project)
-
-**[Halo Jarvis](https://github.com/basementjarvisunleashed-a11y/halo_jarvis)** — J.A.R.V.I.S. on Brilliant Labs Halo glasses. **Speed is the law:** smallest fast vision model entirely on GPU, iPhone/iPad/Watch bridge over Tailscale to a local Unsloth model, streaming answers, sentence-early speech, instant HUD, REA mode. Day-one kit for anyone who buys the glasses: [site](https://basementjarvisunleashed-a11y.github.io/halo_jarvis/) · [quickstart](https://github.com/basementjarvisunleashed-a11y/halo_jarvis/blob/main/docs/quickstart-15-minutes.md)
-
-21 Sats is now the public's: [Version 21 — fork it and make it yours](https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/blob/main/VERSION-21-FORK-IT.md).
+Platforms: Linux · Windows (proven) · macOS · Steam Deck · iPhone/iPad · Android.
+Start: [repo](https://github.com/basementjarvisunleashed-a11y/halo_jarvis) · [benchmarks](https://github.com/basementjarvisunleashed-a11y/halo_jarvis/blob/main/docs/BENCHMARKS.md) · [quickstart](https://github.com/basementjarvisunleashed-a11y/halo_jarvis/blob/main/docs/quickstart-15-minutes.md) · [discussions](https://github.com/basementjarvisunleashed-a11y/halo_jarvis/discussions)
 
 ---
 
